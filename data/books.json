@@ -1,0 +1,30 @@
+[
+  {
+    "id": "book-101",
+    "title": "Алгоритмы. Построение и анализ",
+    "author": "Т. Кормен",
+    "status": "reading",
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "book-102",
+    "title": "Чистый код",
+    "author": "Р. Мартин",
+    "status": "finished",
+    "createdAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": "book-103",
+    "title": "Паттерны проектирования",
+    "author": "Э. Гамма",
+    "status": "available",
+    "createdAt": "2026-12-03T12:15:00.000Z"
+  },
+  {
+    "id": "bk-309d5b6d",
+    "title": "Тестовая книга",
+    "author": "Тест Т.Т.",
+    "status": "reading",
+    "createdAt": "2026-12-14T16:15:44.799Z"
+  }
+]

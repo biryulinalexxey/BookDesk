@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>BookDesk — учебный каталог книг</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>BookDesk</h1>
+      <p class="subtitle">Учебный каталог книг. Данные вымышленные</p>
+    </header>
+
+    <form id="book-form" class="book-form">
+      <label for="title">Название</label>
+      <input id="title" name="title" type="text" maxlength="120" autocomplete="off" required>
+      <label for="author">Автор</label>
+      <input id="author" name="author" type="text" maxlength="80" autocomplete="off" required>
+      <label for="status">Статус</label>
+      <select id="status" name="status">
+        <option value="available">На полке</option>
+        <option value="reading">Читаю</option>
+        <option value="finished">Прочитана</option>
+      </select>
+      <button type="submit">Добавить книгу</button>
+    </form>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <ul id="book-list" class="book-list"></ul>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
