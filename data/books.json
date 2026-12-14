@@ -19,12 +19,5 @@
     "author": "Э. Гамма",
     "status": "available",
     "createdAt": "2026-12-03T12:15:00.000Z"
-  },
-  {
-    "id": "bk-309d5b6d",
-    "title": "Тестовая книга",
-    "author": "Тест Т.Т.",
-    "status": "reading",
-    "createdAt": "2026-12-14T16:15:44.799Z"
   }
 ]
